@@ -13,7 +13,6 @@ const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About us", href: "/about" },
   { label: "Our menu", href: "/menu" },
-  { label: "Contact", href: "/contact" },
 ];
 
 const hours = [
